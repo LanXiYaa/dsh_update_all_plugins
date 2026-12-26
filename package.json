@@ -2,6 +2,7 @@
   "name": "dsh_update_all_plugins",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Check once and update every plugin that has a compatible new version.",
   "homepage": "https://github.com/LanXiYaa/dsh_update_all_plugins#readme",
   "repository": {

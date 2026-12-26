@@ -56,3 +56,7 @@ git@github.com:LanXiYaa/dsh_update_all_plugins.git
 - 检查更新是串行请求 registry 的，插件较多或网络较慢时需要等一会儿；期间会显示已完成/总数。
 - 如果 Host 的 `updateBundle` 长时间不返回，页面只显示「正在更新」并保持禁用，不会自动放弃这一项。
 - 非插件市场来源（Git、本地路径、官方内置）不参与自动更新。
+
+## 许可证
+
+[MIT](LICENSE) © 2026 LanXiYaa
