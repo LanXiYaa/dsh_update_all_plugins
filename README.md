@@ -39,6 +39,7 @@ DSH 插件页里的一个「一键更新」标签页：自动检查所有可升�
 | `locale/zh.json`、`locale/en.json` | 插件页展示的名称、介绍和详情文件 |
 | `docs/DETAIL.md` | 插件详情页里的说明 |
 | `icon.svg` | 插件图标（原始 SVG） |
+| `assets/icon-180.png` | 插件目录收录用的 180×180 PNG 图标 |
 
 ## 开发与安装
 
