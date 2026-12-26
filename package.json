@@ -29,6 +29,7 @@
     "docs/DETAIL.md",
     "docs/screenshot-available.png",
     "docs/screenshot-after.png",
+    "screenshots.json",
     "README.md"
   ],
   "dsh": {
