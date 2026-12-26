@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh_update_all_plugins
+      name: 'dsh_update_all_plugins'

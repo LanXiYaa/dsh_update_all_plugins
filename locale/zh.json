@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "一键更新",
+    "description": "在插件页先检查可用更新，再一次更新所有兼容的新版插件。",
+    "detail": "docs/DETAIL.md"
+  }
+}

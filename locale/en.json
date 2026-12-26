@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Update all",
+    "description": "Check once on the Plugins page, then update every plugin with a compatible new version in one click.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "dsh_update_all_plugins",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Check once and update every plugin that has a compatible new version.",
+  "homepage": "https://github.com/LanXiYaa/dsh_update_all_plugins#readme",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:LanXiYaa/dsh_update_all_plugins.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LanXiYaa/dsh_update_all_plugins/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs/DETAIL.md",
+    "docs/screenshot-available.png",
+    "docs/screenshot-after.png",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}
